@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "locale": "ru-RU",
+    "timezone": "Europe/Moscow",
+    "client_id": "test-client"
+  },
+  "request": {
+    "command": "",
+    "original_utterance": "",
+    "type": "SimpleUtterance",
+    "nlu": {
+      "tokens": [],
+      "entities": []
+    }
+  },
+  "session": {
+    "new": true,
+    "message_id": 0,
+    "session_id": "test-session-1",
+    "skill_id": "test-skill",
+    "user_id": "test-user-1"
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "locale": "ru-RU",
+    "timezone": "Europe/Moscow",
+    "client_id": "test-client"
+  },
+  "request": {
+    "command": "повтори привет",
+    "original_utterance": "повтори привет",
+    "type": "SimpleUtterance",
+    "nlu": {
+      "tokens": ["повтори", "привет"],
+      "entities": []
+    }
+  },
+  "session": {
+    "new": false,
+    "message_id": 1,
+    "session_id": "test-session-repeat",
+    "skill_id": "test-skill",
+    "user_id": "test-user-repeat"
+  },
+  "version": "1.0"
+}
